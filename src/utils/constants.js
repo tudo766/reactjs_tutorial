@@ -3,7 +3,8 @@ export const ROUTES = {
   FOLDER_STRUCTURE: '/folder-structure',
   BUILD_TOOLS: '/build-tools',
   ENVIRONMENT: '/environment',
-  PRODUCTION: '/production'
+  PRODUCTION: '/production',
+  API: '/api'
 };
 
 export const BUILD_TOOLS = {

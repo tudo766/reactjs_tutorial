@@ -7,6 +7,7 @@ import FolderStructurePage from './components/FolderStructurePage';
 import BuildToolsPage from './components/BuildToolsPage';
 import EnvironmentPage from './components/EnvironmentPage';
 import ProductionPage from './components/ProductionPage';
+import ApiPage from './components/ApiPage';
 import { ROUTES } from './utils/constants';
 import './App.css';
 
@@ -25,6 +26,7 @@ function App() {
               <Route path={ROUTES.BUILD_TOOLS} element={<BuildToolsPage />} />
               <Route path={ROUTES.ENVIRONMENT} element={<EnvironmentPage />} />
               <Route path={ROUTES.PRODUCTION} element={<ProductionPage />} />
+              <Route path={ROUTES.API} element={<ApiPage />} />
             </Routes>
           </Content>
         </Layout>

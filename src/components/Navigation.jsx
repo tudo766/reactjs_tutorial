@@ -1,6 +1,6 @@
 import { Layout, Menu, Typography, Button, Space } from 'antd';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { HomeOutlined, FolderOutlined, BuildOutlined, EnvironmentOutlined, RocketOutlined } from '@ant-design/icons';
+import { HomeOutlined, FolderOutlined, BuildOutlined, EnvironmentOutlined, RocketOutlined, ApiOutlined } from '@ant-design/icons';
 import { useApp } from '../contexts/AppContext';
 import { ROUTES } from '../utils/constants';
 
@@ -37,6 +37,11 @@ function Navigation() {
       key: ROUTES.PRODUCTION,
       icon: <RocketOutlined />,
       label: 'Production'
+    },
+    {
+      key: ROUTES.API,
+      icon: <ApiOutlined />,
+      label: 'API'
     }
   ];
 
